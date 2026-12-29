@@ -1,5 +1,6 @@
 # Swiggy Restaurant Catalog Decision Pack
 
+
 ## Clear View of the Project Question
 This repository answers three linked decisions for Swiggy's Tier-1 restaurant catalog (`Mumbai`, `Delhi`, `Bengaluru`, `Hyderabad`, `Chennai`, `Kolkata`, `Pune`, `Ahmedabad`) using reproducible Python scripts, committed outputs, and governed AI documentation:
 
